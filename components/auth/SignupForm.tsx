@@ -86,7 +86,7 @@ export default function SignupForm() {
             <p style={{ fontSize: 15, color: 'var(--pa-text-2)' }}>Free to start. One account for the web and the app.</p>
           </div>
 
-          <ul style={{ margin: 0, paddingLeft: 20, display: 'flex', flexDirection: 'column', gap: 6, fontSize: 14, color: 'var(--pa-text-2)' }}>
+          <ul style={{ margin: 0, paddingLeft: 20, listStyle: 'disc', display: 'flex', flexDirection: 'column', gap: 6, fontSize: 14, color: 'var(--pa-text-2)' }}>
             {INCLUDED.map((t) => <li key={t}>{t}</li>)}
           </ul>
 
@@ -102,7 +102,7 @@ export default function SignupForm() {
           </div>
 
           <label style={{ display: 'flex', flexDirection: 'column', gap: 6, fontSize: 13, color: 'var(--pa-text-2)' }}>
-            Agent join code <span style={{ color: 'var(--pa-text-3)' }}>(optional)</span>
+            <span>Agent join code <span style={{ color: 'var(--pa-text-3)' }}>(optional)</span></span>
             <input style={field} value={join} onChange={(e) => setJoin(e.target.value)} placeholder="From your agent's flyer or message" autoCapitalize="characters" autoComplete="off" maxLength={32} />
           </label>
 
