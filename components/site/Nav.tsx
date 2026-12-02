@@ -23,7 +23,7 @@ export default function Nav({ current = 'none' }: { current?: NavCurrent }) {
   const [open, setOpen] = useState(false);
   const signedIn = !!useAuthUser(); // undefined on the server and during hydration, so "Sign In" renders first
   const color = (k: NavCurrent) => (k === current ? 'var(--pa-text)' : 'var(--pa-text-2)');
-  const signIn = signedIn ? { href: '/dashboard', label: 'Open PropAlpha' } : { href: '/login', label: 'Sign In' };
+  const signIn = signedIn ? { href: '/dashboard', label: 'Open PropAlpha' } : { href: '/login', label: 'Sign in / Sign up' };
 
   return (
     <header style={{ position: 'sticky', top: 0, zIndex: 50, backdropFilter: 'blur(18px)', WebkitBackdropFilter: 'blur(18px)', background: 'color-mix(in srgb, var(--pa-bg) 72%, transparent)', borderBottom: '1px solid var(--pa-border)' }}>

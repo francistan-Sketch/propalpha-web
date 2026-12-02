@@ -56,7 +56,10 @@ export default function Hero() {
             <Link className="pa-btn" href="/download" style={{ display: 'inline-flex', alignItems: 'center', gap: 10, height: 50, padding: '0 22px', borderRadius: 12, background: 'var(--pa-primary)', color: '#fff', fontWeight: 700, fontSize: 16, boxShadow: '0 10px 30px -10px rgba(112,40,184,.8)' }}>
               Download Free<ArrowRight />
             </Link>
-            <a className="pa-btn pa-link" href="#ask" style={{ display: 'inline-flex', alignItems: 'center', height: 50, padding: '0 22px', borderRadius: 12, border: '1px solid var(--pa-border)', background: 'color-mix(in srgb, var(--pa-card) 70%, transparent)', color: 'var(--pa-text)', fontWeight: 600, fontSize: 16 }}>
+            <Link className="pa-btn pa-link" href="/login" style={{ display: 'inline-flex', alignItems: 'center', height: 50, padding: '0 22px', borderRadius: 12, border: '1px solid var(--pa-border)', background: 'color-mix(in srgb, var(--pa-card) 70%, transparent)', color: 'var(--pa-text)', fontWeight: 600, fontSize: 16 }}>
+              Sign in / Sign up
+            </Link>
+            <a className="pa-link" href="#ask" style={{ display: 'inline-flex', alignItems: 'center', height: 50, padding: '0 6px', color: 'var(--pa-text-2)', fontWeight: 600, fontSize: 15 }}>
               See how it works
             </a>
           </div>
