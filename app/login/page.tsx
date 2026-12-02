@@ -107,7 +107,7 @@ function LoginForm() {
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
             <h1 style={{ fontSize: 32 }}>Sign in to PropAlpha</h1>
-            <p style={{ fontSize: 15, color: 'var(--pa-text-2)' }}>Same account as the app.</p>
+            <p style={{ fontSize: 15, color: 'var(--pa-text-2)' }}>Sign in or <Link className="pa-link" href="/signup" style={{ color: 'var(--pa-text)', textDecoration: 'underline' }}>sign up here</Link>.</p>
           </div>
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
